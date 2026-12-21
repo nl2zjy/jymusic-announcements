@@ -1,3 +1,11 @@
 {
-  "announcements": []
+  "announcements": [
+    {
+      "id": "a_1797837627496_4893",
+      "title": "爱你的牛🐮",
+      "content": "♥️♥️♥️♥️♥️        ♥️♥️         ♥️",
+      "date": "2026-12-21",
+      "pinned": true
+    }
+  ]
 }

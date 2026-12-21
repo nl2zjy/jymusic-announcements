@@ -1,3 +1,11 @@
 {
-  "announcements": []
+  "announcements": [
+    {
+      "id": "a_1797834947162_2294",
+      "title": "@",
+      "content": "老家了",
+      "date": "2026-12-21",
+      "pinned": false
+    }
+  ]
 }

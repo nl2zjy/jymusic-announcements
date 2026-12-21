@@ -1,11 +1,11 @@
 {
-    "announcements":  [
-                          {
-                              "content":  "这是公告栏。点编辑可以发布操作说明、更新提示等，内容会自动同步给所有用户。",
-                              "title":  "欢迎使用 JYmusic",
-                              "id":  "welcome",
-                              "pinned":  true,
-                              "date":  "2026-12-21"
-                          }
-                      ]
+  "announcements": [
+    {
+      "id": "a_1797834756247_8268",
+      "title": "操作说明",
+      "content": "更新网址",
+      "date": "2026-12-21",
+      "pinned": false
+    }
+  ]
 }

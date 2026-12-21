@@ -1,6 +1,13 @@
 {
   "announcements": [
     {
+      "id": "a_1797897053371_623",
+      "title": "回来了吗",
+      "content": "金龙鱼",
+      "date": "2026-12-22",
+      "pinned": false
+    },
+    {
       "id": "a_1797867779067_8506",
       "title": "1",
       "content": "123",
